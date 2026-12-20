@@ -1,4 +1,4 @@
-#include "../include/camera.hpp"
+#include "camera.hpp"
 
 camera::camera(unsigned int program, float asp_rat) {
     fov = 90.0f;
