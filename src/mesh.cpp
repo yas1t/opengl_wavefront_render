@@ -1,4 +1,4 @@
-#include "../include/mesh.hpp"
+#include "mesh.hpp"
 
 
 mesh::mesh(unsigned int program, mesh_data *data) {
