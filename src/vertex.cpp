@@ -1,5 +1,5 @@
-#include "../include/vertex.hpp"
-#include "../include/fast_obj.h"
+#include "vertex.hpp"
+#include "fast_obj.h"
 
 mesh_data load_obj(std::string filepath) {
     fastObjMesh *mesh = fast_obj_read(filepath.c_str());
